@@ -1,0 +1,16 @@
+{
+  "name": "typescript-validation-library",
+  "version": "1.0.0",
+  "description": "A small TypeScript validation library built from scratch",
+  "type": "module",
+  "scripts": {
+    "test": "tsx tests/validation.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.20.0",
+    "typescript": "^7.0.2"
+  }
+}
